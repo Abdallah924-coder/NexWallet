@@ -1,0 +1,11 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0a0a1a; color: #e8f0ff; font-family: 'Inter', 'Segoe UI', sans-serif; }
+input, textarea, select, button { font-family: inherit; }
+select option { background: #0d1628; color: #e8f0ff; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(99,102,241,0.4); border-radius: 4px; }
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

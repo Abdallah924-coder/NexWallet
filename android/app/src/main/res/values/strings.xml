@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NexWallet</string>
+    <string name="title_activity_main">NexWallet</string>
+    <string name="package_name">com.nexwallet.app</string>
+    <string name="custom_url_scheme">com.nexwallet.app</string>
+</resources>
